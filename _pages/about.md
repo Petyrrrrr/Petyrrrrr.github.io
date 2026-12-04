@@ -12,7 +12,7 @@ I'm a Ph.D. candidate at Princeton [ORFE](https://orfe.princeton.edu/), advised 
 
 I received my B.S. degree from [MIT](https://www.mit.edu/) in 2024 with a double major in Math and CS. During my time at MIT, I was fortunate to work with Prof. [Guy Bresler](https://www.mit.edu/~gbresler/) and Prof. [Yury Polyanskiy](https://people.lids.mit.edu/yp/homepage/) on projects in statistics and theoretical computer science.
 
-Previously, I was a Research Scientist intern at Meta Superintelligence Labs (FAIR) in 2026, where I worked on autoresearch agents and multi-agent systems. I also did an internship in Quantitative Research at Citadel Securities, Miami, in 2024 where I built trade impact models for high-frequency markets.
+Previously, I was a Research Scientist intern at Meta Superintelligence Labs (FAIR) in 2026, where I worked on autoresearch agents and multi-agent systems. I also did an internship in Quantitative Research at Citadel Securities (Miami) in 2024 where I built trade impact models for high-frequency markets.
 
 I grew up in Shanghai, China, and went to [PRISMS](https://prismsus.org/) for high school in Princeton, NJ.
 
