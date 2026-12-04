@@ -18,6 +18,8 @@ I grew up in Shanghai, China, and went to [PRISMS](https://prismsus.org/) for hi
 
 Research interests
 ======
-I’m interested in studying deep learning theoretically and empirically. At the moment, I'm broadly thinking about analyzing the scaling limits and scaling law of deep networks. 
+My PhD research focuses on studying deep learning theoretically and empirically and analyzing the scaling limits and scaling law of deep networks.
+
+On my free time, I also think about multi-agent systems, AI/human alignment, and autoresearch.
 
 Much of my past work at MIT happened at the intersection of theoretical CS and statistics, where I explored non-asymptotic and high-dimensional inference problems and their average-case complexity.
