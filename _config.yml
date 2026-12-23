@@ -191,6 +191,10 @@ collections:
 
 # Defaults
 defaults:
+  - scope:
+      path: "mars/index.html"
+    values:
+      sitemap: false
   # _posts
   - scope:
       path: ""
