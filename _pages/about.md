@@ -1,14 +1,13 @@
 ---
 permalink: /
 title: "About me"
-excerpt: "About me"
-author_profile: true
-redirect_from: 
+layout: about
+redirect_from:
   - /about/
   - /about.html
 ---
 
-I'm a Ph.D. candidate at Princeton [ORFE](https://orfe.princeton.edu/), advised by Prof. [Boris Hanin](https://boris-hanin.github.io/). I'm honored to be supported by [the Francis Robbins Upton Fellowship](https://gradschool.princeton.edu/financial-support/fellowships/princeton-fellowships/francis-robbins-upton-fellowship). You can find my CV [here](../assets/Tianze_CV_2701.pdf).
+I'm a Ph.D. candidate at Princeton [ORFE](https://orfe.princeton.edu/), advised by Prof. [Boris Hanin](https://boris-hanin.github.io/). I'm honored to be supported by [the Francis Robbins Upton Fellowship](https://gradschool.princeton.edu/financial-support/fellowships/princeton-fellowships/francis-robbins-upton-fellowship). You can find my CV [here]({{ site.cv }}).
 
 I received my B.S. degree from [MIT](https://www.mit.edu/) in 2024 with a double major in Math and CS. During my time at MIT, I was fortunate to work with Prof. [Guy Bresler](https://www.mit.edu/~gbresler/) and Prof. [Yury Polyanskiy](https://people.lids.mit.edu/yp/homepage/) on projects in statistics and theoretical computer science.
 

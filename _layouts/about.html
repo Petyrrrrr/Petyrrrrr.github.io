@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }} - {{ site.title }}</title>
+  <link rel="canonical" href="{{ site.url }}/">
+  <link rel="stylesheet" href="/assets/about.css">
+</head>
+<body>
+  <header><div class="wrap"><a href="/">{{ site.title }}</a></div></header>
+  <main class="wrap">
+    <aside>
+      <img src="/images/profile.png" alt="{{ site.title }}">
+      <div>
+        <strong>{{ site.title }}</strong>
+        <p>PhD Candidate at Princeton University</p>
+      </div>
+      <div class="contact">
+        <button type="button" aria-expanded="false" aria-controls="links"
+          onclick="this.setAttribute('aria-expanded', this.getAttribute('aria-expanded') !== 'true')">Follow</button>
+        <ul id="links">
+          <li><i aria-hidden="true">&#xf041;</i> San Francisco, CA</li>
+          <li><a href="mailto:tzjiang@princeton.edu"><i aria-hidden="true">&#xf0e0;</i> Email</a></li>
+          <li><a href="https://scholar.google.com/citations?user=lQscqDAAAAAJ&amp;hl=en"><i aria-hidden="true">&#xf19d;</i> Google Scholar</a></li>
+        </ul>
+      </div>
+    </aside>
+    <article>
+      <h1>{{ page.title }}</h1>
+      {{ content }}
+    </article>
+  </main>
+  <footer><div class="wrap">&copy; {{ site.time | date: '%Y' }} {{ site.title }}</div></footer>
+</body>
+</html>
